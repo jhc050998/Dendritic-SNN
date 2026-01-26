@@ -4,8 +4,10 @@ This is the official code repository for the paper: DN<sup>2</sup>S: Non-Linear 
 
 In our paper, we introduce:
 
-- **A novel brain-inspired dendritic SNN model:** 
+- **A novel brain-inspired dendritic spiking neural model:** The model combines dendritic nonlinear computation and spike representation in a novel way specialized for vision tasks. Dendritic nonlinear spiking neuron (DNSN) is a component spiking neural model with a complex dendritic structure that includes dendritic nonlinear (DN) and Dendritic memory (DM) modules.
 
 <p align="center">
 <img src="images/neurons.png" width="75%" height="75%" />
 </p>
+
+
