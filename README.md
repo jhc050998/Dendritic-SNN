@@ -15,3 +15,15 @@ In our paper, we introduce:
 <p align="center">
 <img src="images/mechanisms.png" width="85%" height="85%" />
 </p>
+
+## Software & Hardware Requirements
+
+The implementation is based on Pytorch and the required environmental dependencies are relatively simple. Version control tool is not necessary.
+
+All the code is easy to run directly on CPU and common Nvidia GPUs. The experiments on simple datasets can be done on CPU in proper time but the ones on more complex data is recommended to use GPU.
+
+## Details
+
+Detailed descriptions of each .py file about what it is and how it can do is provided as follows:
+
+
