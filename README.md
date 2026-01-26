@@ -28,5 +28,11 @@ Detailed descriptions of each .py file about what it is and how it can do is pro
 
 **1. DIF_cnn_mnist.py & DIF_vgg_mnist.py:**  Our model, Dendritic nonlinear spiking neural network (DN<sup>2</sup>S) working on classic benchmarks MNIST and Fashion-MNIST. It is easy to modify the code and try different VGGs and smaller model architectures.
 
+**2. DIF_vgg_cifar.py & DIF_resnet19_cifar.py:** Our model used to solve more challenging CIFAR10 and CIFAR100 image benchmarks. Different VGG and ResNet architecture can be applied with slight modification of the source code.
+
+**3. DIF_cnn_nmnist.py & DIF_vgg_nmnist.py:** Our model used to solve the event-based vision task Neuromorphic-MNIST with different model architecture.
+
+**4. DIF_vgg_cifar10dvs.py & DIF_vgg_dvsGesture.py:** Our model used to solve more complex neuromorphic image tasks. Different model architectures such as VGG5, VGG11, and VGG16 can be easily constructed with the code.
+
 
 
