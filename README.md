@@ -26,4 +26,7 @@ All the code is easy to run directly on CPU and common Nvidia GPUs. The experime
 
 Detailed descriptions of each .py file about what it is and how it can do is provided as follows:
 
+**1. DIF_cnn_mnist.py & DIF_vgg_mnist.py:**  Our model, Dendritic nonlinear spiking neural network (DN<sup>2</sup>S) working on classic benchmarks MNIST and Fashion-MNIST. It is easy to modify the code and try different VGGs and smaller model architectures.
+
+
 
