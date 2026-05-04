@@ -10,7 +10,7 @@ In our paper, we introduce:
 <img src="images/neurons.png" width="85%" height="85%" />
 </p>
 
-- **Deep network architectures constructed based on DenSN:** A DenSN captures a patch of the input image flow, which then undergoes synaptic binarization, production in dendrites, and weighted sum in membrane to form a spike signal in the output feature map. The DM module modifies the inputs over time by retaining the feature map from the previous time step and adding it to the current map after multiplying it by a learnable parameter \alpha. In addition, a typical deep learning architecture with eleven layers is shown, eight of which use DNSNs to form the feature extractor.
+- **Deep network architectures constructed based on DenSN:** A DenSN captures a patch of the input image flow, which then undergoes synaptic binarization, production in dendrites, and weighted sum in membrane to form a spike signal in the output feature map. The DM module modifies the inputs over time by retaining the feature map from the previous time step and adding it to the current map after multiplying it by a learnable parameter \alpha. In addition, a typical deep learning architecture with eleven layers is shown, eight of which use DenSNs to form the feature extractor.
 
 <p align="center">
 <img src="images/mechanisms.png" width="85%" height="85%" />
